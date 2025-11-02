@@ -1,0 +1,23 @@
+section h3,
+section h4,
+section p{
+    color: #1d1d1d;
+}
+
+section p{
+    opacity: 0.7;
+}
+
+.section_2 h3,
+.section_5 h3{
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer_link,
+.footer_site{
+    display: flex;
+    justify-content: space-between;
+}
